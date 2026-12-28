@@ -1,0 +1,19 @@
+name: hips-network
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - r-base>=4.2.0
+  - r-essentials
+  - r-tidyverse       # ggplot2, dplyr, tidyr, readr, purrr, tibble, stringr, forcats
+  - r-readxl          # read .xlsx input data
+  - r-openxlsx        # write .xlsx output tables
+  - r-igraph          # core network analysis
+  - r-ggrepel         # non-overlapping plot labels
+  - r-patchwork       # multi-panel figure layout
+  - r-scales          # axis formatting
+  - r-janitor         # data cleaning utilities
+  - r-rcpp
+  - r-ggraph
+  # To restore: conda env create -f environment.yml
+  # Then in R: source("R/50_run_all.R")
