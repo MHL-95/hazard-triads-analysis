@@ -2,7 +2,7 @@
 
 Data and code for ERL-125460, by Meng-Hui Lin and Ching-Pin Tung.
 
-This folder contains the analysis code and documentation. The companion reproduction archive contains the input data, saved simulations and outputs. To run the analysis, use the archive as the project root.
+This folder contains the analysis code and documentation. The companion reproduction archive on Zenodo ([10.5281/zenodo.25716364](https://doi.org/10.5281/zenodo.25716364)) contains the input data, saved simulations and outputs. To run the analysis, download the archive and use it as the project root.
 
 ## Files
 
